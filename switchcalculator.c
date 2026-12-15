@@ -15,7 +15,7 @@ int main(){
     printf("ENTER THE SECOND NUMBER: ");
     scanf("%f", &b);
 
-    printf("WHAT OPERATION TO PEROFRM (+,-,*,/): ");
+    printf("WHAT OPERATION TO PERFORM (+,-,*,/): ");
     scanf (" %c", &operator );
 
     switch(operator){
